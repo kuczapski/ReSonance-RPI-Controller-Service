@@ -1,0 +1,22 @@
+The application has two main functionalities:
+
+1. Listens to all available MIDI Channels in the system and whenever a midi message is received it forwards the MIDI message in a text format to the /dev/ttyAM0 serial communication port
+The format of the message format is MIDI:xxxxxxxxxxx  where XX is the data represented in hexadecimal format. (Each byte 2 characters)
+The application should not stole the MIDI data from the system so it can be consumed by other applications too.
+
+
+2. The application will be responsible to manage the execution of a set of scripts running other applications. 
+the scripts will files be stored in a folder "synth" with the naming convension synth/<instrument>.<voice>.sh 
+
+The application will listen the /dev/ttyAM0 serial port and whenever it receives a message with the format "evt-current-instrument <instrument>.<voice>" 
+it will stop the previously running script and start the new script according to the parameter.
+Notes:
+1. If the "evt-current-instrument <instrument>.<voice>" refer to a script already running it will be ignored
+2. If the "evt-current-instrument <instrument>.<voice>" refer to a non-existing script than it will be ignored
+
+The application must maintain live the selected script. 
+IF the script ends or fails the application must restart it imediatelly.
+
+The application will run on a RPI 5 running Rasbian OS Trixy with PipeWire and Alasa installed. 
+
+

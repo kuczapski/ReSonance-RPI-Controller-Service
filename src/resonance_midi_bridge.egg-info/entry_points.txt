@@ -1,0 +1,2 @@
+[console_scripts]
+resonance-midi-bridge = resonance_midi_bridge.__main__:main

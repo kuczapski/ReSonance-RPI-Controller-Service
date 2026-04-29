@@ -1,0 +1,26 @@
+[Unit]
+Description=ReSonance Controller
+After=network.target pipewire.service
+Wants=network.target
+
+[Service]
+Type=simple
+User=resonance
+Group=resonance
+WorkingDirectory=~/resonance_midi_bridge
+
+ExecStart=~/resonance_midi_bridge/start.sh
+
+Restart=always
+RestartSec=2
+
+# Put console output into journald
+StandardOutput=journal
+StandardError=journal
+
+# Useful environment for Python
+Environment=PYTHONUNBUFFERED=1
+Environment=HOME=~/resonance_midi_bridge
+
+[Install]
+WantedBy=multi-user.target

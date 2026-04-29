@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/resonance_midi_bridge/__init__.py
+src/resonance_midi_bridge/__main__.py
+src/resonance_midi_bridge/app.py
+src/resonance_midi_bridge/config.py
+src/resonance_midi_bridge/midi.py
+src/resonance_midi_bridge/serial_bridge.py
+src/resonance_midi_bridge/synth_supervisor.py
+src/resonance_midi_bridge.egg-info/PKG-INFO
+src/resonance_midi_bridge.egg-info/SOURCES.txt
+src/resonance_midi_bridge.egg-info/dependency_links.txt
+src/resonance_midi_bridge.egg-info/entry_points.txt
+src/resonance_midi_bridge.egg-info/requires.txt
+src/resonance_midi_bridge.egg-info/top_level.txt

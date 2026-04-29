@@ -1,0 +1,1 @@
+cd ~/resonance_midi_bridge && ./.venv/bin/resonance-midi-bridge --serial-port /dev/ttyAMA0 --synth-dir ./synth --log-level INFO
